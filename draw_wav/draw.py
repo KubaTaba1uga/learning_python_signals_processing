@@ -6,7 +6,6 @@ import sys
 import librosa
 import librosa.display
 import matplotlib.pyplot as plt
-import numpy as np
 
 
 def plot_waveform(path: str, sr: int | None, mono: bool, max_seconds: float | None) -> None:
