@@ -1,0 +1,3 @@
+"""
+ZCR = Zero-crossing rate
+"""
